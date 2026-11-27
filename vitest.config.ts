@@ -4,5 +4,5 @@ import { defineConfig } from "vitest/config";
 
 export default defineConfig({
   resolve: { alias: { "@": path.resolve(__dirname, "src") } },
-  test: { testTimeout: 30000, fileParallelism: false },
+  test: { testTimeout: 30000, fileParallelism: false, exclude: ["e2e/**", "node_modules/**"] },
 });

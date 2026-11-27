@@ -34,6 +34,8 @@ export function BookingForm({ lang, dict, services, barbers, initialService, ini
 
   useEffect(() => {
     let cancelled = false;
+    // Intentional: reset the list while the new day/barber/service loads.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setSlots(null);
     setChoice(null);
     loadSlots(serviceId, date, barberId).then((r) => !cancelled && setSlots(r));
