@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BarberFlow – barbershop booking demo
 
-## Getting Started
+A demo barbershop website with online booking and a staff admin area. **Fictional business, demo data only.**
+Languages: English (default), Dutch, French (`/en`, `/nl`, `/fr`).
 
-First, run the development server:
+## What it does
+- **Customer:** browse services and barbers, pick a service (e.g. 90-minute haircut), a barber or "any available", a date and a free time slot, then confirm. A private link lets the customer view or cancel the booking.
+- **Staff admin (`/en/admin`):** dashboard (today, upcoming, revenue from demo data, cancellation rate, service popularity), day/week calendar, bookings with search/filter and status changes, services, barber working hours/breaks/time off (owner), customers (owner), activity history (owner). Barbers only see their own appointments.
+- **No double booking:** availability is re-checked on the server, and a PostgreSQL exclusion constraint (`booking_no_overlap`) makes overlapping bookings for one barber impossible even under simultaneous requests.
 
+## Stack
+Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · PostgreSQL + Prisma 7 · Auth.js (credentials) · Zod · Vitest · Playwright
+
+## Setup
 ```bash
+npm install
+cp .env.example .env        # fill DATABASE_URL, DIRECT_URL, AUTH_SECRET
+npx prisma migrate deploy   # create tables
+npx prisma db seed          # demo data (this also RESETS the database)
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```
+Local PostgreSQL option: `docker run -e POSTGRES_PASSWORD=pw -p 5432:5432 postgres:16`, then use `postgresql://postgres:pw@localhost:5432/postgres` for both URLs.
+
+Demo logins (fake accounts, password `demo1234`): `owner@barberflow.demo` (owner), `jonas@barberflow.demo` (barber).
+
+**Reset the demo:** `npm run db:seed` wipes bookings, customers and users and recreates the demo data.
+
+## Tests
+```bash
+npm test                    # unit + integration tests (integration tests use the database in .env)
+npm run build && npx playwright test   # end-to-end demo workflow
+node scripts/check-i18n.mjs # EN/NL/FR dictionaries have identical keys
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deployment (free tier)
+Vercel (Hobby) + Neon (free Postgres). Set `DATABASE_URL` (pooled), `DIRECT_URL`, `AUTH_SECRET`, `AUTH_TRUST_HOST=true`, `NEXT_PUBLIC_SITE_URL` in the Vercel project settings, then deploy.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## SEO and privacy notes
+Public pages have unique titles/descriptions, canonical + hreflang, Open Graph, `sitemap.xml`, `robots.txt` and Schema.org JSON-LD (no invented address, rating or phone). Admin, login, booking-token and lookup pages are `noindex`, disallowed in robots and excluded from the sitemap. Technical SEO does not guarantee rankings.
+Only name, email and optional phone are collected. The privacy page is a placeholder to replace before real use.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Simulated / simplified
+- No emails are sent (the confirmation page shows the private link).
+- No payments.
+- One shop timezone: times are stored as shop-local wall-clock values (UTC instants), so there is no DST handling.
+- Barber photos are generated initials, not real photos.
