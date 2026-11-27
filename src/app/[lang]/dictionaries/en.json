@@ -1,0 +1,33 @@
+{
+  "meta": { "homeTitle": "BarberFlow Demo Barbershop – book your cut online", "homeDesc": "Demo barbershop website: classic cuts, beard trims and hot towel shaves. Choose a barber and book an available time online.", "bookTitle": "Book an appointment", "bookDesc": "Pick a service, barber and time. Instant confirmation, free cancellation.", "servicesTitle": "Services and prices", "servicesDesc": "Our service menu with durations and prices.", "teamTitle": "Our barbers", "teamDesc": "Meet the barbers behind the chairs." },
+  "nav": { "home": "Home", "services": "Services", "team": "Barbers", "book": "Book now", "manage": "My booking", "admin": "Staff login", "language": "Language" },
+  "demoBanner": "Demo website – fictional business, demo data only. Not a real shop; bookings are not real.",
+  "home": { "eyebrow": "Demo barbershop", "title": "Sharp cuts. Calm chairs.", "lead": "Classic barbering with a modern booking flow. Pick your barber, pick your time, done in under a minute.", "cta": "Book your chair", "seeServices": "See services", "hoursTitle": "Opening hours", "hours": "Tuesday – Saturday: 09:00 – 18:00 (Monday: Karim only, 10:00 – 18:00)", "closed": "Sunday: closed", "locationTitle": "Find us", "location": "Address and phone are placeholders in this demo.", "why1": "No double bookings", "why1d": "Every slot is checked on the server before it is confirmed.", "why2": "Your barber, your time", "why2d": "Choose a favourite barber or let us pick whoever is free.", "why3": "Cancel in one click", "why3d": "Use the private link in your confirmation to cancel and free the slot." },
+  "services": { "title": "Services and prices", "minutes": "min", "from": "Price", "book": "Book this" },
+  "team": { "title": "Our barbers", "book": "Book with {name}" },
+  "book": {
+    "title": "Book an appointment", "step1": "Service", "step2": "Barber", "step3": "Date & time", "step4": "Your details",
+    "anyBarber": "Any available barber", "pickDate": "Choose a date", "pickTime": "Choose a time", "noSlots": "No free times on this day. Try another date or barber.", "loading": "Loading times…",
+    "name": "Full name", "email": "Email", "phone": "Phone (optional)", "submit": "Confirm booking", "submitting": "Booking…",
+    "privacy": "We only use your details to manage this demo booking. Demo data is reset regularly.",
+    "errors": { "name": "Please enter your name (at least 2 characters).", "email": "Please enter a valid email address.", "slot": "Sorry, that time was just taken. Please choose another.", "past": "That time is in the past.", "generic": "Something went wrong. Please try again.", "choose": "Please choose a service, barber and time first." },
+    "with": "with", "on": "on", "at": "at", "total": "Total"
+  },
+  "confirm": { "title": "Booking confirmed", "thanks": "Thank you, {name}! Your appointment is booked.", "keep": "Keep this private link to view or cancel your booking:", "ref": "Reference", "cancelled": "This booking has been cancelled and the time is free again.", "cancelBtn": "Cancel booking", "cancelling": "Cancelling…", "sure": "Cancel this appointment?", "yes": "Yes, cancel", "no": "Keep it", "notFound": "Booking not found.", "status": { "CONFIRMED": "Confirmed", "COMPLETED": "Completed", "CANCELLED": "Cancelled", "NO_SHOW": "No show" }, "emailNote": "Demo: no email is sent. Save this page's link." },
+  "manage": { "title": "Find my booking", "lead": "Paste your private booking link or code.", "code": "Booking code", "go": "Open booking" },
+  "footer": { "demo": "BarberFlow is a portfolio demo. All businesses, people and prices are fictional.", "privacy": "Privacy notice (placeholder)" },
+  "login": { "title": "Staff login", "email": "Email", "password": "Password", "submit": "Sign in", "demoHint": "Demo accounts: owner@barberflow.demo or jonas@barberflow.demo, password demo1234", "invalid": "Wrong email or password." },
+  "admin": {
+    "nav": { "dashboard": "Dashboard", "calendar": "Calendar", "bookings": "Bookings", "services": "Services", "barbers": "Barbers", "customers": "Customers", "activity": "Activity", "signOut": "Sign out" },
+    "dashboard": { "title": "Dashboard", "today": "Today's appointments", "upcoming": "Upcoming (7 days)", "revenue": "Revenue (demo data)", "cancellations": "Cancellation rate", "popular": "Service popularity", "none": "Nothing yet." },
+    "calendar": { "title": "Calendar", "day": "Day", "week": "Week", "prev": "Previous", "next": "Next", "today": "Today", "empty": "No appointments." },
+    "bookings": { "title": "Bookings", "search": "Search name or email", "all": "All statuses", "customer": "Customer", "service": "Service", "barber": "Barber", "when": "When", "status": "Status", "actions": "Actions", "complete": "Complete", "cancel": "Cancel", "noShow": "No show", "empty": "No bookings match." },
+    "services": { "title": "Services", "name": "Name", "duration": "Duration (min)", "price": "Price (EUR)", "active": "Active", "save": "Save", "saved": "Saved" },
+    "barbers": { "title": "Barbers", "hours": "Working hours", "day": "Day", "start": "Start", "end": "End", "break": "Break", "off": "Day off", "timeOff": "Time off", "add": "Add time off", "from": "From", "to": "To", "reason": "Reason", "save": "Save", "saved": "Saved" },
+    "customers": { "title": "Customers", "visits": "Visits", "empty": "No customers yet." },
+    "activity": { "title": "Activity history", "empty": "No activity yet." },
+    "forbidden": "You do not have access to this page."
+  },
+  "days": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+  "errors": { "notFound": "Page not found", "notFoundText": "That page does not exist.", "home": "Back to home", "error": "Something went wrong", "retry": "Try again" }
+}

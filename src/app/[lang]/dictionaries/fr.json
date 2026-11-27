@@ -1,0 +1,33 @@
+{
+  "meta": { "homeTitle": "BarberFlow, salon de barbier fictif – réservez en ligne", "homeDesc": "Site de démonstration d'un barbier : coupes classiques, taille de barbe et rasage serviette chaude. Choisissez votre barbier et réservez un créneau en ligne.", "bookTitle": "Prendre rendez-vous", "bookDesc": "Choisissez une prestation, un barbier et un horaire. Confirmation immédiate, annulation gratuite.", "servicesTitle": "Prestations et tarifs", "servicesDesc": "Notre carte de prestations avec durées et tarifs.", "teamTitle": "Nos barbiers", "teamDesc": "Découvrez les barbiers derrière les fauteuils." },
+  "nav": { "home": "Accueil", "services": "Prestations", "team": "Barbiers", "book": "Réserver", "manage": "Mon rendez-vous", "admin": "Espace équipe", "language": "Langue" },
+  "demoBanner": "Site de démonstration – entreprise fictive, données de démo uniquement. Ce n'est pas un vrai salon ; les rendez-vous ne sont pas réels.",
+  "home": { "eyebrow": "Salon de barbier fictif", "title": "Coupes nettes. Fauteuils sereins.", "lead": "Le barbier classique avec une réservation moderne. Choisissez votre barbier et votre horaire, en moins d'une minute.", "cta": "Réservez votre fauteuil", "seeServices": "Voir les prestations", "hoursTitle": "Horaires", "hours": "Du mardi au samedi : 09h00 – 18h00 (lundi : Karim uniquement, 10h00 – 18h00)", "closed": "Dimanche : fermé", "locationTitle": "Nous trouver", "location": "L'adresse et le téléphone sont des espaces réservés dans cette démo.", "why1": "Jamais de double réservation", "why1d": "Chaque créneau est vérifié sur le serveur avant d'être confirmé.", "why2": "Votre barbier, votre horaire", "why2d": "Choisissez votre barbier préféré ou laissez-nous attribuer celui qui est libre.", "why3": "Annulation en un clic", "why3d": "Utilisez le lien privé de votre confirmation pour annuler et libérer le créneau." },
+  "services": { "title": "Prestations et tarifs", "minutes": "min", "from": "Prix", "book": "Réserver" },
+  "team": { "title": "Nos barbiers", "book": "Réserver avec {name}" },
+  "book": {
+    "title": "Prendre rendez-vous", "step1": "Prestation", "step2": "Barbier", "step3": "Date et heure", "step4": "Vos coordonnées",
+    "anyBarber": "Premier barbier disponible", "pickDate": "Choisissez une date", "pickTime": "Choisissez une heure", "noSlots": "Aucun créneau libre ce jour-là. Essayez une autre date ou un autre barbier.", "loading": "Chargement des créneaux…",
+    "name": "Nom complet", "email": "E-mail", "phone": "Téléphone (facultatif)", "submit": "Confirmer la réservation", "submitting": "Réservation…",
+    "privacy": "Vos données servent uniquement à gérer ce rendez-vous de démonstration. Les données de démo sont réinitialisées régulièrement.",
+    "errors": { "name": "Saisissez votre nom (au moins 2 caractères).", "email": "Saisissez une adresse e-mail valide.", "slot": "Désolé, ce créneau vient d'être pris. Choisissez-en un autre.", "past": "Ce créneau est dans le passé.", "generic": "Une erreur s'est produite. Veuillez réessayer.", "choose": "Choisissez d'abord une prestation, un barbier et un horaire." },
+    "with": "avec", "on": "le", "at": "à", "total": "Total"
+  },
+  "confirm": { "title": "Rendez-vous confirmé", "thanks": "Merci, {name} ! Votre rendez-vous est réservé.", "keep": "Conservez ce lien privé pour consulter ou annuler votre rendez-vous :", "ref": "Référence", "cancelled": "Ce rendez-vous est annulé et le créneau est de nouveau libre.", "cancelBtn": "Annuler le rendez-vous", "cancelling": "Annulation…", "sure": "Annuler ce rendez-vous ?", "yes": "Oui, annuler", "no": "Le garder", "notFound": "Rendez-vous introuvable.", "status": { "CONFIRMED": "Confirmé", "COMPLETED": "Terminé", "CANCELLED": "Annulé", "NO_SHOW": "Absent" }, "emailNote": "Démo : aucun e-mail n'est envoyé. Conservez le lien de cette page." },
+  "manage": { "title": "Retrouver mon rendez-vous", "lead": "Collez votre lien privé ou votre code.", "code": "Code de réservation", "go": "Ouvrir le rendez-vous" },
+  "footer": { "demo": "BarberFlow est une démo de portfolio. Toutes les entreprises, personnes et tarifs sont fictifs.", "privacy": "Notice de confidentialité (espace réservé)" },
+  "login": { "title": "Connexion équipe", "email": "E-mail", "password": "Mot de passe", "submit": "Se connecter", "demoHint": "Comptes de démo : owner@barberflow.demo ou jonas@barberflow.demo, mot de passe demo1234", "invalid": "E-mail ou mot de passe incorrect." },
+  "admin": {
+    "nav": { "dashboard": "Tableau de bord", "calendar": "Calendrier", "bookings": "Rendez-vous", "services": "Prestations", "barbers": "Barbiers", "customers": "Clients", "activity": "Activité", "signOut": "Se déconnecter" },
+    "dashboard": { "title": "Tableau de bord", "today": "Rendez-vous du jour", "upcoming": "À venir (7 jours)", "revenue": "Chiffre d'affaires (données de démo)", "cancellations": "Taux d'annulation", "popular": "Prestations populaires", "none": "Rien pour l'instant." },
+    "calendar": { "title": "Calendrier", "day": "Jour", "week": "Semaine", "prev": "Précédent", "next": "Suivant", "today": "Aujourd'hui", "empty": "Aucun rendez-vous." },
+    "bookings": { "title": "Rendez-vous", "search": "Rechercher un nom ou un e-mail", "all": "Tous les statuts", "customer": "Client", "service": "Prestation", "barber": "Barbier", "when": "Quand", "status": "Statut", "actions": "Actions", "complete": "Terminer", "cancel": "Annuler", "noShow": "Absent", "empty": "Aucun rendez-vous trouvé." },
+    "services": { "title": "Prestations", "name": "Nom", "duration": "Durée (min)", "price": "Prix (EUR)", "active": "Actif", "save": "Enregistrer", "saved": "Enregistré" },
+    "barbers": { "title": "Barbiers", "hours": "Horaires de travail", "day": "Jour", "start": "Début", "end": "Fin", "break": "Pause", "off": "Jour de repos", "timeOff": "Congés", "add": "Ajouter un congé", "from": "Du", "to": "Au", "reason": "Motif", "save": "Enregistrer", "saved": "Enregistré" },
+    "customers": { "title": "Clients", "visits": "Visites", "empty": "Aucun client pour l'instant." },
+    "activity": { "title": "Historique d'activité", "empty": "Aucune activité pour l'instant." },
+    "forbidden": "Vous n'avez pas accès à cette page."
+  },
+  "days": ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"],
+  "errors": { "notFound": "Page introuvable", "notFoundText": "Cette page n'existe pas.", "home": "Retour à l'accueil", "error": "Une erreur s'est produite", "retry": "Réessayer" }
+}
